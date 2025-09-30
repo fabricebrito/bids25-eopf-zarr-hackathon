@@ -16,3 +16,8 @@ nir = dt["measurements/reflectance/r10m"]["b08"].chunk({"x": 512, "y": 512})
 
 Note: this is a proof of concept, not by any means the solution for the problem
 
+Contributors:
+
+- @fabricebrito
+- @simonevaccari
+- @pl-marasco
